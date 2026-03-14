@@ -2,6 +2,7 @@ import Section1 from "../components/Sections/Section1";
 import Section2 from "../components/Sections/Section2";
 import Navbar from "../components/Navbar";
 import Section3 from "../components/Sections/Section3";
+import Section4 from "../components/Sections/Section4";
 
 export default function Home() {
   return (
@@ -10,6 +11,7 @@ export default function Home() {
       <Section1 />
       <Section2 />
       <Section3 />
+      <Section4 />
     </>
   );
 }
