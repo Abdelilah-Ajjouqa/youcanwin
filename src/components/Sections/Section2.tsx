@@ -1,7 +1,7 @@
 import { FaRegCheckCircle } from "react-icons/fa"
 import { HiOutlineCalendar, HiOutlineDeviceMobile, HiOutlineGift } from "react-icons/hi"
 import { IoIosStats } from "react-icons/io"
-import { TbLayersSubtract } from "react-icons/tb"
+import { IoAlbumsOutline } from "react-icons/io5"
 
 const Section2 = () => {
     return (
@@ -48,7 +48,7 @@ const Section2 = () => {
                                 <div className="flex gap-4 items-start">
                                     <div
                                         className="w-10 h-10 rounded-full bg-[#F0FDF4] flex items-center justify-center  shrink-0">
-                                        <TbLayersSubtract className="text-magic-green-1" />
+                                        <IoAlbumsOutline className="text-magic-green-1" />
                                     </div>
                                     <div>
                                         <h4 className="font-bold text-gray-900">Collection digitale</h4>

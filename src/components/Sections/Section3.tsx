@@ -1,8 +1,8 @@
 import { AiOutlineQrcode } from "react-icons/ai";
 import { HiOutlineGift } from "react-icons/hi";
 import { HiOutlinePuzzlePiece } from "react-icons/hi2";
+import { IoAlbumsOutline } from "react-icons/io5";
 import { MdOutlineShoppingCart } from "react-icons/md";
-import { TbLayersSubtract } from "react-icons/tb";
 
 const Section3 = () => {
     return (
@@ -41,7 +41,7 @@ const Section3 = () => {
                         <div className="flex flex-col items-center">
                             <div
                                 className="w-16 h-16 bg-white border-2 border-green-100 rounded-2xl flex items-center justify-center text-greenStart text-xl shadow-sm mb-6 relative">
-                                <TbLayersSubtract size={24} className="text-magic-green-1" />
+                                <IoAlbumsOutline size={24} className="text-magic-green-1" />
                                 <span
                                     className="absolute -top-3 -right-22 w-6 h-6 bg-magic-green text-white rounded-full text-xs flex items-center justify-center">3</span>
                             </div>

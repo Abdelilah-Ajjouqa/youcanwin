@@ -1,9 +1,8 @@
 import { BsCloudDownload } from "react-icons/bs";
 import { GiSettingsKnobs } from "react-icons/gi";
-import { GrMultiple } from "react-icons/gr";
 import { HiOutlineGift, HiOutlineUserGroup } from "react-icons/hi";
 import { IoIosArrowForward } from "react-icons/io";
-import { IoNotificationsOutline, IoSettingsOutline } from "react-icons/io5";
+import { IoAlbumsOutline, IoNotificationsOutline, IoSettingsOutline } from "react-icons/io5";
 import { MdOutlineQrCode2 } from "react-icons/md";
 import { SiSimpleanalytics } from "react-icons/si";
 
@@ -86,7 +85,7 @@ const Section5 = () => {
 
                         <div className="bg-white p-6 rounded-xl hover:shadow-md transition border border-gray-100">
                             <div className="text-magic-green-1 mb-4 h-14 w-14 rounded-xl bg-[#F0FDF4] flex items-center justify-center shrink-0">
-                                <GrMultiple size={25} />
+                                <IoAlbumsOutline size={25} />
                             </div>
                             <h3 className="font-bold text-sm mb-2">Multi-campagnes</h3>
                             <p className="text-xs text-gray-500">Gérez plusieurs campagnes simultanément</p>
