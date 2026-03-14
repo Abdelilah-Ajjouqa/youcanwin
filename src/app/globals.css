@@ -1,16 +1,17 @@
-@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
 @import "tailwindcss";
-
-:root {
-    --font-roboto: "Roboto", sans-serif;
-}
 
 @theme {
     --color-magic-green-1: #16A34A;
     --color-magic-green-2: #0B6B3A;
-    --background-image-magic-green: linear-gradient(
-        90deg,
-        var(--color-magic-green-1),
-        var(--color-magic-green-2)
-    );
+    --background-image-magic-green: linear-gradient(90deg,
+            var(--color-magic-green-1),
+            var(--color-magic-green-2));
+}
+
+@utility text-gradient-magic {
+    @apply bg-magic-green bg-clip-text text-transparent inline-block;
+}
+
+@utility text-custom-color {
+    @apply text-[#475569];
 }
