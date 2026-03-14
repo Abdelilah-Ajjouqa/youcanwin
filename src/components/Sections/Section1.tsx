@@ -1,5 +1,25 @@
 import { IoIosArrowForward } from "react-icons/io"
 
+const stats = [
+  {
+    value: "500K+",
+    valueClassName: "text-greenStart text-magic-green-2",
+    label: "Interactions/mois",
+  },
+  {
+    value: "50+",
+    valueClassName: "text-[#B01219]",
+    label: "Marques actives",
+  },
+  {
+    value: "x3.5",
+    valueClassName: "text-magic-green-2",
+    label: "ROI moyen",
+  },
+]
+
+const trustedBrands = ["Maroc Telecom", "Inwi", "Orange", "Carrefour"]
+
 const Section1 = () => {
   return (
     <section className="pt-32 pb-20 bg-white">
@@ -28,18 +48,12 @@ const Section1 = () => {
 
             {/* Static */}
             <div className="flex gap-8 text-sm md:text-base pb-2 w-full">
-              <div>
-                <span className="block text-[40px] font-bold text-greenStart text-magic-green-2">500K+</span>
-                <span className="text-custom-color text-sm uppercase tracking-wide">Interactions/mois</span>
-              </div>
-              <div>
-                <span className="block text-[40px] font-bold text-[#B01219]">50+</span>
-                <span className="text-custom-color text-sm uppercase tracking-wide">Marques actives</span>
-              </div>
-              <div>
-                <span className="block text-[40px] font-bold text-magic-green-2">x3.5</span>
-                <span className="text-custom-color text-sm uppercase tracking-wide">ROI moyen</span>
-              </div>
+              {stats.map((stat) => (
+                <div key={stat.label}>
+                  <span className={`block text-[40px] font-bold ${stat.valueClassName}`}>{stat.value}</span>
+                  <span className="text-custom-color text-sm uppercase tracking-wide">{stat.label}</span>
+                </div>
+              ))}
             </div>
 
             {/* Buttons */}
@@ -66,10 +80,9 @@ const Section1 = () => {
             <div className="pt-4">
               <p className="text-xs text-[#64748B] uppercase tracking-widest mb-4">Ils nous font confiance</p>
               <div className="flex gap-6 opacity-60 grayscale hover:grayscale-0 transition-all duration-300">
-                <div className="text-sm text-[#64748B]">Maroc Telecom</div>
-                <div className="text-sm text-[#64748B]">Inwi</div>
-                <div className="text-sm text-[#64748B]">Orange</div>
-                <div className="text-sm text-[#64748B]">Carrefour</div>
+                {trustedBrands.map((brand) => (
+                  <div key={brand} className="text-sm text-[#64748B]">{brand}</div>
+                ))}
               </div>
             </div>
           </div>
