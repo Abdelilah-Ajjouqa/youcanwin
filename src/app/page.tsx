@@ -7,6 +7,8 @@ import Section5 from "../components/Sections/Section5";
 import Section6 from "../components/Sections/Section6";
 import Section7 from "../components/Sections/Section7";
 import Section8 from "../components/Sections/Section8";
+import Section9 from "../components/Sections/Section9";
+import Footer from "../components/Footer";
 
 export default function Home() {
   return (
@@ -20,6 +22,8 @@ export default function Home() {
       <Section6 />
       <Section7 />
       <Section8 />
+      <Section9 />
+      <Footer />
     </>
   );
 }
