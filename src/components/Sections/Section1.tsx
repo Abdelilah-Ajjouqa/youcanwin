@@ -1,6 +1,6 @@
 import { IoIosArrowForward } from "react-icons/io"
 
-const Section = () => {
+const Section1 = () => {
   return (
     <section className="pt-32 pb-20 bg-white">
       <div className="max-w-360 mx-auto px-4 sm:px-6 lg:px-8">
@@ -84,4 +84,4 @@ const Section = () => {
   )
 }
 
-export default Section
+export default Section1

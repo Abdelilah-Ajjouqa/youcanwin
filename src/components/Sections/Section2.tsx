@@ -3,7 +3,7 @@ import { HiOutlineCalendar, HiOutlineDeviceMobile, HiOutlineGift } from "react-i
 import { IoIosStats } from "react-icons/io"
 import { TbLayersSubtract } from "react-icons/tb"
 
-export const SecondeSection = () => {
+const Section2 = () => {
     return (
         <>
             <section className="py-20 bg-gray-50">
@@ -92,3 +92,5 @@ export const SecondeSection = () => {
         </>
     )
 }
+
+export default Section2;
