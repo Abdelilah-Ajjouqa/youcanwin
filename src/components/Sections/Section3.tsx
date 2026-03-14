@@ -4,6 +4,54 @@ import { HiOutlinePuzzlePiece } from "react-icons/hi2";
 import { IoAlbumsOutline } from "react-icons/io5";
 import { MdOutlineShoppingCart } from "react-icons/md";
 
+const data = [
+    {
+        id: 1,
+        title: "Achat produit",
+        description: "Le client achète votre produit en magasin",
+        icon: MdOutlineShoppingCart,
+        wrapperClassName: "w-16 h-16 bg-white border-2 border-green-100 rounded-2xl flex items-center justify-center text-xl shadow-sm mb-6 relative",
+        iconClassName: "text-magic-green-1",
+        badgeClassName: "bg-magic-green",
+    },
+    {
+        id: 2,
+        title: "Scan QR Code",
+        description: "Il scanne le code sur l'emballage",
+        icon: AiOutlineQrcode,
+        wrapperClassName: "w-16 h-16 bg-white border-2 border-green-100 rounded-2xl flex items-center justify-center text-greenStart text-xl shadow-sm mb-6 relative",
+        iconClassName: "text-magic-green-1",
+        badgeClassName: "bg-magic-green",
+    },
+    {
+        id: 3,
+        title: "Déblocage carte",
+        description: "Une carte digitale est débloquée",
+        icon: IoAlbumsOutline,
+        wrapperClassName: "w-16 h-16 bg-white border-2 border-green-100 rounded-2xl flex items-center justify-center text-greenStart text-xl shadow-sm mb-6 relative",
+        iconClassName: "text-magic-green-1",
+        badgeClassName: "bg-magic-green",
+    },
+    {
+        id: 4,
+        title: "Collection",
+        description: "Il complète sa collection",
+        icon: HiOutlinePuzzlePiece,
+        wrapperClassName: "w-16 h-16 bg-white border-2 border-[#FECACA] rounded-2xl flex items-center justify-center text-greenStart text-xl shadow-sm mb-6 relative",
+        iconClassName: "text-[#DC2626]",
+        badgeClassName: "bg-[#DC2626]",
+    },
+    {
+        id: 5,
+        title: "Récompenses",
+        description: "Participe aux tirages",
+        icon: HiOutlineGift,
+        wrapperClassName: "w-16 h-16 bg-white border-2 border-[#FECACA] rounded-2xl flex items-center justify-center text-redStart text-xl shadow-sm mb-6 relative group-hover:border-redStart transition-colors",
+        iconClassName: "text-[#DC2626]",
+        badgeClassName: "bg-[#DC2626]",
+    },
+];
+
 const Section3 = () => {
     return (
         <>
@@ -15,61 +63,24 @@ const Section3 = () => {
 
                     {/* icons */}
                     <div className="relative grid grid-cols-2 md:grid-cols-5 gap-8">
+                        {data.map((step) => {
+                            const Icon = step.icon;
 
-                        <div className="flex flex-col items-center">
-                            <div
-                                className="w-16 h-16 bg-white border-2 border-green-100 rounded-2xl flex items-center justify-center text-xl shadow-sm mb-6 relative">
-                                <MdOutlineShoppingCart size={24} className="text-magic-green-1" />
-                                <span
-                                    className="absolute -top-3 -right-22 w-6 h-6 bg-magic-green text-white rounded-full text-xs flex items-center justify-center">1</span>
-                            </div>
-                            <h3 className="font-bold text-sm mb-1">Achat produit</h3>
-                            <p className="text-xs text-gray-500">Le client achète votre produit en magasin</p>
-                        </div>
-
-                        <div className="flex flex-col items-center">
-                            <div
-                                className="w-16 h-16 bg-white border-2 border-green-100 rounded-2xl flex items-center justify-center text-greenStart text-xl shadow-sm mb-6 relative">
-                                <AiOutlineQrcode size={24} className="text-magic-green-1" />
-                                <span
-                                    className="absolute -top-3 -right-22 w-6 h-6 bg-magic-green text-white rounded-full text-xs flex items-center justify-center">2</span>
-                            </div>
-                            <h3 className="font-bold text-sm mb-1">Scan QR Code</h3>
-                            <p className="text-xs text-gray-500">Il scanne le code sur l'emballage</p>
-                        </div>
-
-                        <div className="flex flex-col items-center">
-                            <div
-                                className="w-16 h-16 bg-white border-2 border-green-100 rounded-2xl flex items-center justify-center text-greenStart text-xl shadow-sm mb-6 relative">
-                                <IoAlbumsOutline size={24} className="text-magic-green-1" />
-                                <span
-                                    className="absolute -top-3 -right-22 w-6 h-6 bg-magic-green text-white rounded-full text-xs flex items-center justify-center">3</span>
-                            </div>
-                            <h3 className="font-bold text-sm mb-1">Déblocage carte</h3>
-                            <p className="text-xs text-gray-500">Une carte digitale est débloquée</p>
-                        </div>
-
-                        <div className="flex flex-col items-center">
-                            <div
-                                className="w-16 h-16 bg-white border-2 border-[#FECACA] rounded-2xl flex items-center justify-center text-greenStart text-xl shadow-sm mb-6 relative">
-                                <HiOutlinePuzzlePiece size={24} className="text-[#DC2626]"/>
-                                <span
-                                    className="absolute -top-3 -right-22 w-6 h-6 bg-[#DC2626] text-white rounded-full text-xs flex items-center justify-center">4</span>
-                            </div>
-                            <h3 className="font-bold text-sm mb-1">Collection</h3>
-                            <p className="text-xs text-gray-500">Il complète sa collection</p>
-                        </div>
-
-                        <div className="flex flex-col items-center">
-                            <div
-                                className="w-16 h-16 bg-white border-2 border-[#FECACA] rounded-2xl flex items-center justify-center text-redStart text-xl shadow-sm mb-6 relative group-hover:border-redStart transition-colors">
-                                <HiOutlineGift size={24} className="text-[#DC2626]" />
-                                <span
-                                    className="absolute -top-3 -right-22 w-6 h-6 bg-[#DC2626] text-white rounded-full text-xs flex items-center justify-center">5</span>
-                            </div>
-                            <h3 className="font-bold text-sm mb-1">Récompenses</h3>
-                            <p className="text-xs text-gray-500">Participe aux tirages</p>
-                        </div>
+                            return (
+                                <div key={step.id} className="flex flex-col items-center">
+                                    <div className={step.wrapperClassName}>
+                                        <Icon size={24} className={step.iconClassName} />
+                                        <span
+                                            className={`absolute -top-3 -right-22 w-6 h-6 ${step.badgeClassName} text-white rounded-full text-xs flex items-center justify-center`}
+                                        >
+                                            {step.id}
+                                        </span>
+                                    </div>
+                                    <h3 className="font-bold text-sm mb-1">{step.title}</h3>
+                                    <p className="text-xs text-gray-500">{step.description}</p>
+                                </div>
+                            );
+                        })}
 
                     </div>
                 </div>

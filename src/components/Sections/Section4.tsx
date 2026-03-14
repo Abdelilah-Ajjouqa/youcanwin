@@ -1,6 +1,24 @@
 import { FaRegHeart } from "react-icons/fa";
 import { IoFlashOutline } from "react-icons/io5";
 
+const valueCards = [
+    {
+        title: "Engagement immédiat",
+        description: "Chaque produit devient une opportunité de jeu",
+        icon: IoFlashOutline,
+    },
+    {
+        title: "Fidélisation naturelle",
+        description: "Les clients reviennent pour compléter leur collection",
+        icon: FaRegHeart,
+    },
+    {
+        title: "Viralité organique",
+        description: "Les fans partagent et échangent entre eux",
+        icon: IoFlashOutline,
+    },
+];
+
 const Section4 = () => {
     return (
         <>
@@ -13,30 +31,20 @@ const Section4 = () => {
 
                     {/* icons & carts */}
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                        <div
-                            className="bg-white/10 backdrop-blur-sm p-8 rounded-xl">
-                            <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center mx-auto mb-4">
-                                <IoFlashOutline size={26} />
-                            </div>
-                            <h3 className="font-bold mb-2">Engagement immédiat</h3>
-                            <p className="text-[16px] text-[#F0FDF4]">Chaque produit devient une opportunité de jeu</p>
-                        </div>
-                        <div
-                            className="bg-white/10 backdrop-blur-sm p-8 rounded-xl">
-                            <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center mx-auto mb-4">
-                                <FaRegHeart size={26} />
-                            </div>
-                            <h3 className="font-bold mb-2">Fidélisation naturelle</h3>
-                            <p className="text-[16px] text-[#F0FDF4]">Les clients reviennent pour compléter leur collection</p>
-                        </div>
-                        <div
-                            className="bg-white/10 backdrop-blur-sm p-8 rounded-xl">
-                            <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center mx-auto mb-4">
-                                <IoFlashOutline size={26} />
-                            </div>
-                            <h3 className="font-bold mb-2">Viralité organique</h3>
-                            <p className="text-[16px] text-[#F0FDF4]">Les fans partagent et échangent entre eux</p>
-                        </div>
+                        {valueCards.map((card) => {
+                            const Icon = card.icon;
+
+                            return (
+                                <div key={card.title}
+                                    className="bg-white/10 backdrop-blur-sm p-8 rounded-xl">
+                                    <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center mx-auto mb-4">
+                                        <Icon size={26} />
+                                    </div>
+                                    <h3 className="font-bold mb-2">{card.title}</h3>
+                                    <p className="text-[16px] text-[#F0FDF4]">{card.description}</p>
+                                </div>
+                            );
+                        })}
                     </div>
                 </div>
             </section>

@@ -6,6 +6,49 @@ import { IoAlbumsOutline, IoNotificationsOutline, IoSettingsOutline } from "reac
 import { MdOutlineQrCode2 } from "react-icons/md";
 import { SiSimpleanalytics } from "react-icons/si";
 
+const backofficeFeatures = [
+    {
+        title: "Générateur QR Codes",
+        description: "Créez et téléchargez vos QR codes uniques en masse",
+        icon: MdOutlineQrCode2,
+    },
+    {
+        title: "CRM Participants",
+        description: "Collectez et gérez vos participants avec segmentation avancée",
+        icon: HiOutlineUserGroup,
+    },
+    {
+        title: "Configuration jeux",
+        description: "Paramétrez entièrement vos jeux : règles, lots, durée, visuels",
+        icon: GiSettingsKnobs,
+    },
+    {
+        title: "Analytics temps réel",
+        description: "Suivez vos KPIs : scans, conversions, engagement, ROI",
+        icon: SiSimpleanalytics,
+    },
+    {
+        title: "Gestion des lots",
+        description: "Définissez vos récompenses et gérez les tirages au sort",
+        icon: HiOutlineGift,
+    },
+    {
+        title: "Notifications",
+        description: "Envoyez des push, emails et SMS à vos participants",
+        icon: IoNotificationsOutline,
+    },
+    {
+        title: "Export données",
+        description: "Téléchargez vos données en CSV, Excel ou via API",
+        icon: BsCloudDownload,
+    },
+    {
+        title: "Multi-campagnes",
+        description: "Gérez plusieurs campagnes simultanément",
+        icon: IoAlbumsOutline,
+    },
+];
+
 const Section5 = () => {
     return (
         <>
@@ -24,72 +67,19 @@ const Section5 = () => {
 
                     {/* icons &  carts */}
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                        {backofficeFeatures.map((feature) => {
+                            const Icon = feature.icon;
 
-                        <div className="bg-white p-6 rounded-xl hover:shadow-md transition border border-gray-100">
-                            <div className="text-magic-green-1 mb-4 h-14 w-14 rounded-xl bg-[#F0FDF4] flex items-center justify-center shrink-0">
-                                <MdOutlineQrCode2 size={25} />
-                            </div>
-                            <h3 className="font-bold text-sm mb-2">Générateur QR Codes</h3>
-                            <p className="text-xs text-gray-500">Créez et téléchargez vos QR codes uniques en masse</p>
-                        </div>
-
-                        <div className="bg-white p-6 rounded-xl hover:shadow-md transition border border-gray-100">
-                            <div className="text-magic-green-1 mb-4 h-14 w-14 rounded-xl bg-[#F0FDF4] flex items-center justify-center shrink-0">
-                                <HiOutlineUserGroup size={25} />
-                            </div>
-                            <h3 className="font-bold text-sm mb-2">CRM Participants</h3>
-                            <p className="text-xs text-gray-500">Collectez et gérez vos participants avec segmentation avancée
-                            </p>
-                        </div>
-
-                        <div className="bg-white p-6 rounded-xl hover:shadow-md transition border border-gray-100">
-                            <div className="text-magic-green-1 mb-4 h-14 w-14 rounded-xl bg-[#F0FDF4] flex items-center justify-center shrink-0">
-                                <GiSettingsKnobs size={25} />
+                            return (
+                                <div key={feature.title} className="bg-white p-6 rounded-xl hover:shadow-md transition border border-gray-100">
+                                    <div className="text-magic-green-1 mb-4 h-14 w-14 rounded-xl bg-[#F0FDF4] flex items-center justify-center shrink-0">
+                                        <Icon size={25} />
+                                    </div>
+                                    <h3 className="font-bold text-sm mb-2">{feature.title}</h3>
+                                    <p className="text-xs text-gray-500">{feature.description}</p>
                                 </div>
-                            <h3 className="font-bold text-sm mb-2">Configuration jeux</h3>
-                            <p className="text-xs text-gray-500">Paramétrez entièrement vos jeux : règles, lots, durée, visuels
-                            </p>
-                        </div>
-
-                        <div className="bg-white p-6 rounded-xl hover:shadow-md transition border border-gray-100">
-                            <div className="text-magic-green-1 mb-4 h-14 w-14 rounded-xl bg-[#F0FDF4] flex items-center justify-center shrink-0">
-                                <SiSimpleanalytics size={25} />
-                            </div>
-                            <h3 className="font-bold text-sm mb-2">Analytics temps réel</h3>
-                            <p className="text-xs text-gray-500">Suivez vos KPIs : scans, conversions, engagement, ROI</p>
-                        </div>
-
-                        <div className="bg-white p-6 rounded-xl hover:shadow-md transition border border-gray-100">
-                            <div className="text-magic-green-1 mb-4 h-14 w-14 rounded-xl bg-[#F0FDF4] flex items-center justify-center shrink-0">
-                                <HiOutlineGift size={25} />
-                            </div>
-                            <h3 className="font-bold text-sm mb-2">Gestion des lots</h3>
-                            <p className="text-xs text-gray-500">Définissez vos récompenses et gérez les tirages au sort</p>
-                        </div>
-
-                        <div className="bg-white p-6 rounded-xl hover:shadow-md transition border border-gray-100">
-                            <div className="text-magic-green-1 mb-4 h-14 w-14 rounded-xl bg-[#F0FDF4] flex items-center justify-center shrink-0">
-                                <IoNotificationsOutline size={25} />
-                            </div>
-                            <h3 className="font-bold text-sm mb-2">Notifications</h3>
-                            <p className="text-xs text-gray-500">Envoyez des push, emails et SMS à vos participants</p>
-                        </div>
-
-                        <div className="bg-white p-6 rounded-xl hover:shadow-md transition border border-gray-100">
-                            <div className="text-magic-green-1 mb-4 h-14 w-14 rounded-xl bg-[#F0FDF4] flex items-center justify-center shrink-0">
-                                <BsCloudDownload size={25} />
-                            </div>
-                            <h3 className="font-bold text-sm mb-2">Export données</h3>
-                            <p className="text-xs text-gray-500">Téléchargez vos données en CSV, Excel ou via API</p>
-                        </div>
-
-                        <div className="bg-white p-6 rounded-xl hover:shadow-md transition border border-gray-100">
-                            <div className="text-magic-green-1 mb-4 h-14 w-14 rounded-xl bg-[#F0FDF4] flex items-center justify-center shrink-0">
-                                <IoAlbumsOutline size={25} />
-                            </div>
-                            <h3 className="font-bold text-sm mb-2">Multi-campagnes</h3>
-                            <p className="text-xs text-gray-500">Gérez plusieurs campagnes simultanément</p>
-                        </div>
+                            );
+                        })}
                     </div>
 
                     {/* button */}

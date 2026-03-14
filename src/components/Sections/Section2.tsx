@@ -3,6 +3,29 @@ import { HiOutlineCalendar, HiOutlineDeviceMobile, HiOutlineGift } from "react-i
 import { IoIosStats } from "react-icons/io"
 import { IoAlbumsOutline } from "react-icons/io5"
 
+const features = [
+    {
+        title: "Activation instantanée",
+        description: "QR codes uniques sur chaque produit",
+        icon: HiOutlineDeviceMobile,
+    },
+    {
+        title: "Collection digitale",
+        description: "Cartes de joueurs, raretés, échanges",
+        icon: IoAlbumsOutline,
+    },
+    {
+        title: "Récompenses exclusives",
+        description: "Tirages au sort, lots partenaires, expériences VIP",
+        icon: HiOutlineGift,
+    },
+    {
+        title: "Analytics avancés",
+        description: "Dashboard temps réel, insights consommateurs",
+        icon: IoIosStats,
+    },
+]
+
 const Section2 = () => {
     return (
         <>
@@ -34,50 +57,22 @@ const Section2 = () => {
 
                             {/* icons & infos */}
                             <div className="space-y-6">
-                                <div className="flex gap-4 items-start">
-                                    <div
-                                        className="w-10 h-10 rounded-full bg-[#F0FDF4] flex items-center justify-center  shrink-0">
-                                        <HiOutlineDeviceMobile className="text-magic-green-1" />
-                                    </div>
-                                    <div>
-                                        <h4 className="font-bold text-gray-900">Activation instantanée</h4>
-                                        <p className="text-sm text-gray-500">QR codes uniques sur chaque produit</p>
-                                    </div>
-                                </div>
+                                {features.map((feature) => {
+                                    const Icon = feature.icon
 
-                                <div className="flex gap-4 items-start">
-                                    <div
-                                        className="w-10 h-10 rounded-full bg-[#F0FDF4] flex items-center justify-center  shrink-0">
-                                        <IoAlbumsOutline className="text-magic-green-1" />
-                                    </div>
-                                    <div>
-                                        <h4 className="font-bold text-gray-900">Collection digitale</h4>
-                                        <p className="text-sm text-gray-500">Cartes de joueurs, raretés, échanges</p>
-                                    </div>
-                                </div>
-
-                                <div className="flex gap-4 items-start">
-                                    <div
-                                        className="w-10 h-10 rounded-full bg-[#F0FDF4] flex items-center justify-center  shrink-0">
-                                        <HiOutlineGift className="text-magic-green-1" />
-                                    </div>
-                                    <div>
-                                        <h4 className="font-bold text-gray-900">Récompenses exclusives</h4>
-                                        <p className="text-sm text-gray-500">Tirages au sort, lots partenaires, expériences VIP
-                                        </p>
-                                    </div>
-                                </div>
-                                
-                                <div className="flex gap-4 items-start">
-                                    <div
-                                        className="w-10 h-10 rounded-full bg-[#F0FDF4] flex items-center justify-center  shrink-0">
-                                        <IoIosStats className="text-magic-green-1" />
-                                    </div>
-                                    <div>
-                                        <h4 className="font-bold text-gray-900">Analytics avancés</h4>
-                                        <p className="text-sm text-gray-500">Dashboard temps réel, insights consommateurs</p>
-                                    </div>
-                                </div>
+                                    return (
+                                        <div key={feature.title} className="flex gap-4 items-start">
+                                            <div
+                                                className="w-10 h-10 rounded-full bg-[#F0FDF4] flex items-center justify-center  shrink-0">
+                                                <Icon className="text-magic-green-1" />
+                                            </div>
+                                            <div>
+                                                <h4 className="font-bold text-gray-900">{feature.title}</h4>
+                                                <p className="text-sm text-gray-500">{feature.description}</p>
+                                            </div>
+                                        </div>
+                                    )
+                                })}
                             </div>
 
                             {/* button */}
