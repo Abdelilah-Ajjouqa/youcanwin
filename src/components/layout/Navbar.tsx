@@ -1,5 +1,5 @@
 import { IoIosArrowForward } from "react-icons/io"
-import { Logo } from "./UI/Logo"
+import { Logo } from "../UI/Logo"
 
 
 const Navbar = () => {

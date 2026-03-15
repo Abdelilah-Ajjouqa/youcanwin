@@ -1,6 +1,6 @@
 import { FaFacebookF, FaInstagram, FaLinkedinIn, FaXTwitter } from "react-icons/fa6";
 import { HiOutlineShieldCheck } from "react-icons/hi2";
-import { Logo } from "./UI/Logo";
+import { Logo } from "../UI/Logo";
 
 const socialLinks = [
     { label: "Facebook", icon: FaFacebookF, href: "#" },

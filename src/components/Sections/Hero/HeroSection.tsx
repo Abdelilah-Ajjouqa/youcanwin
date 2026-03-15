@@ -1,24 +1,5 @@
 import { IoIosArrowForward } from "react-icons/io"
-
-const stats = [
-  {
-    value: "500K+",
-    valueClassName: "text-greenStart text-magic-green-2",
-    label: "Interactions/mois",
-  },
-  {
-    value: "50+",
-    valueClassName: "text-[#B01219]",
-    label: "Marques actives",
-  },
-  {
-    value: "x3.5",
-    valueClassName: "text-magic-green-2",
-    label: "ROI moyen",
-  },
-]
-
-const trustedBrands = ["Maroc Telecom", "Inwi", "Orange", "Carrefour"]
+import { stats, trustedBrands } from "./hero.data"
 
 const Section1 = () => {
   return (
