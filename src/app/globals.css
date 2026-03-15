@@ -15,3 +15,7 @@
 @utility text-custom-color {
     @apply text-[#475569];
 }
+
+html {
+    scroll-behavior: smooth;
+}

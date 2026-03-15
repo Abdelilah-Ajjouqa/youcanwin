@@ -14,7 +14,7 @@ const legalLinks = ["games@agency.africa", "Mentions légales", "Protection des 
 
 const Footer = () => {
     return (
-        <footer className="border-t border-[#E2E8F0] bg-[#F8FAFC]">
+        <footer id="about" className="scroll-mt-24 border-t border-[#E2E8F0] bg-[#F8FAFC]">
             <div className="mx-auto max-w-6xl px-4 py-12">
                 <div className="grid grid-cols-1 gap-10 md:grid-cols-3">
                     <div>

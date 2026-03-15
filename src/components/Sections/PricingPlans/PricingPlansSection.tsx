@@ -3,7 +3,7 @@ import { plans } from "./PricingPlans.data";
 
 const PricingPlansSection = () => {
     return (
-        <section className="bg-[#F8FAFC] py-16">
+        <section id="pricing-plans" className="scroll-mt-24 bg-[#F8FAFC] py-16">
             <div className="mx-auto max-w-6xl px-4">
                 <div className="mb-10 text-center">
                     <h2 className="mb-3 text-2xl font-bold text-[#0F172A] md:text-4xl">Des formules adaptées à votre échelle</h2>

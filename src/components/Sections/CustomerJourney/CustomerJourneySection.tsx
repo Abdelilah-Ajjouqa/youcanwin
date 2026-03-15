@@ -3,7 +3,7 @@ import { data } from "./CustomerJourney.data";
 const CustomerJourneySection = () => {
     return (
         <>
-            <section className="py-24 bg-white">
+            <section id="customer-journey" className="py-24 bg-white">
                 <div className="max-w-7xl mx-auto px-4 text-center">
                     {/* title & description */}
                     <h2 className="text-3xl font-bold mb-4">Un parcours client simple et engageant</h2>

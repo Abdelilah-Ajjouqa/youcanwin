@@ -2,7 +2,7 @@ import { games } from "./GameCatalog.data";
 
 const GameCatalogSection = () => {
     return (
-        <section className="bg-[#edf0f4] py-16 md:py-20">
+        <section id="game-catalog" className="scroll-mt-24 bg-[#edf0f4] py-16 md:py-20">
             <div className="mx-auto max-w-6xl px-4 md:px-5">
                 <div className="mb-10 text-center md:mb-12">
                     <h2 className="mb-3 text-3xl font-bold tracking-tight text-slate-900 md:text-4xl">Catalogue de jeux</h2>

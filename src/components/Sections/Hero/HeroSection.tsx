@@ -48,7 +48,7 @@ const HeroSection = () => {
                   <IoIosArrowForward size={16} />
                 </span>
               </a>
-              <a href="#"
+              <a href="#customer-journey"
                 className="bg-white border relative text-gray-700 border-gray-300 px-8 py-3.5 rounded-xl font-semibold hover:bg-gray-50 transition flex items-center justify-center gap-2">
                 <img src="light.svg" alt="light-icon" /> Comment ça marche
               </a>

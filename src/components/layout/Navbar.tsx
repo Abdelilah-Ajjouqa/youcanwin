@@ -19,11 +19,11 @@ const Navbar = () => {
 
                     {/* links */}
                     <div className="hidden md:flex space-x-8 items-center text-sm font-medium text-[#334155]">
-                        <a href="#" className="hover:text-green-600 transition">Nos offres</a>
-                        <a href="#" className="hover:text-green-600 transition">Nos jeux</a>
-                        <a href="#" className="hover:text-green-600 transition">Album 2025</a>
-                        <a href="#" className="hover:text-green-600 transition">À propos</a>
-                        <a href="#"
+                        <a href="#pricing-plans" className="hover:text-green-600 transition">Nos offres</a>
+                        <a href="#game-catalog" className="hover:text-green-600 transition">Nos jeux</a>
+                        <a href="#game-catalog" className="hover:text-green-600 transition">Album 2025</a>
+                        <a href="#about" className="hover:text-green-600 transition">À propos</a>
+                        <a href="#demo-cta"
                             className="group bg-magic-green text-white drop-shadow-lg px-5 py-2.5 gap-2 rounded-lg flex items-center">
                             <span>
                                 Demander une démo

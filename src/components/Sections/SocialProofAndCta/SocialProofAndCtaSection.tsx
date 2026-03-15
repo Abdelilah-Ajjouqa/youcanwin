@@ -2,7 +2,7 @@ import { actions, stats } from "./SocialProofAndCta.data";
 
 const SocialProofAndCtaSection = () => {
     return (
-        <section>
+        <section id="demo-cta" className="scroll-mt-24">
             <div className="bg-[#F8FAFC] py-14">
                 <div className="mx-auto grid max-w-6xl grid-cols-2 gap-10 px-4 text-center md:grid-cols-4">
                     {stats.map((stat) => {
