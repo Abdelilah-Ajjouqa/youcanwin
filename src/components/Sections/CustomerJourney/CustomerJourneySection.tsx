@@ -1,6 +1,6 @@
-import { data } from "./customerJourney.data";
+import { data } from "./CustomerJourney.data";
 
-const Section3 = () => {
+const CustomerJourneySection = () => {
     return (
         <>
             <section className="py-24 bg-white">
@@ -37,4 +37,4 @@ const Section3 = () => {
     )
 }
 
-export default Section3;
+export default CustomerJourneySection;

@@ -1,6 +1,6 @@
-import { metrics } from "./scalabilityMetrics.data";
+import { metrics } from "./ScalabilityMetrics.data";
 
-const Section6 = () => {
+const ScalabilityMetricsSection = () => {
     return (
         <>
             <section className="border-y border-gray-100 bg-white py-12">
@@ -23,4 +23,4 @@ const Section6 = () => {
     )
 }
 
-export default Section6;
+export default ScalabilityMetricsSection;

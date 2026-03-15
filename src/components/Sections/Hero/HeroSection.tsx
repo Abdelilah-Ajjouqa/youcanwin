@@ -1,7 +1,7 @@
 import { IoIosArrowForward } from "react-icons/io"
-import { stats, trustedBrands } from "./hero.data"
+import { stats, trustedBrands } from "./Hero.data"
 
-const Section1 = () => {
+const HeroSection = () => {
   return (
     <section className="pt-32 pb-20 bg-white">
       <div className="max-w-360 mx-auto px-4 sm:px-6 lg:px-8">
@@ -78,4 +78,4 @@ const Section1 = () => {
   )
 }
 
-export default Section1
+export default HeroSection

@@ -2,7 +2,7 @@ import { IoIosArrowForward } from "react-icons/io";
 import { IoSettingsOutline } from "react-icons/io5";
 import { backofficeFeatures } from "./BackOfficeFeature.data";
 
-const Section5 = () => {
+const BackofficeFeaturesSection = () => {
     return (
         <>
             <section className="py-20 bg-gray-50">
@@ -48,4 +48,4 @@ const Section5 = () => {
     )
 }
 
-export default Section5;
+export default BackofficeFeaturesSection;

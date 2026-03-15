@@ -1,6 +1,6 @@
-import { games } from "./gameCatalog.data";
+import { games } from "./GameCatalog.data";
 
-const Section8 = () => {
+const GameCatalogSection = () => {
     return (
         <section className="bg-[#edf0f4] py-16 md:py-20">
             <div className="mx-auto max-w-6xl px-4 md:px-5">
@@ -50,4 +50,4 @@ const Section8 = () => {
     );
 };
 
-export default Section8;
+export default GameCatalogSection;

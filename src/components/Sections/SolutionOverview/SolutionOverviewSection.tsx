@@ -1,8 +1,8 @@
 import { FaRegCheckCircle } from "react-icons/fa"
 import { HiOutlineCalendar } from "react-icons/hi"
-import { features } from "./solutionOverview.data"
+import { features } from "./SolutionOverview.data"
 
-const Section2 = () => {
+const SolutionOverviewSection = () => {
     return (
         <>
             <section className="py-20 bg-gray-50">
@@ -64,4 +64,4 @@ const Section2 = () => {
     )
 }
 
-export default Section2;
+export default SolutionOverviewSection;

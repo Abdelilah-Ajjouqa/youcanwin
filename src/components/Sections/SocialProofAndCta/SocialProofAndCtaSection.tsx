@@ -1,6 +1,6 @@
-import { actions, stats } from "./socialProofAndCta.data";
+import { actions, stats } from "./SocialProofAndCta.data";
 
-const Section9 = () => {
+const SocialProofAndCtaSection = () => {
     return (
         <section>
             <div className="bg-[#F8FAFC] py-14">
@@ -48,4 +48,4 @@ const Section9 = () => {
     );
 };
 
-export default Section9;
+export default SocialProofAndCtaSection;

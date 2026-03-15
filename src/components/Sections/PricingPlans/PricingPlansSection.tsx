@@ -1,7 +1,7 @@
 import { HiCheck } from "react-icons/hi";
-import { plans } from "./pricingPlans.data";
+import { plans } from "./PricingPlans.data";
 
-const Section7 = () => {
+const PricingPlansSection = () => {
     return (
         <section className="bg-[#F8FAFC] py-16">
             <div className="mx-auto max-w-6xl px-4">
@@ -49,4 +49,4 @@ const Section7 = () => {
     )
 }
 
-export default Section7;
+export default PricingPlansSection;

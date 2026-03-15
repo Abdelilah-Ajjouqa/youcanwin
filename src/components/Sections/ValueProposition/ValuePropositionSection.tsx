@@ -1,6 +1,6 @@
-import { valueCards } from "./valueProposition.data";
+import { valueCards } from "./ValueProposition.data";
 
-const Section4 = () => {
+const ValuePropositionSection = () => {
     return (
         <>
             <section className="py-20 bg-magic-green text-center text-white">
@@ -33,4 +33,4 @@ const Section4 = () => {
     )
 }
 
-export default Section4;
+export default ValuePropositionSection;
